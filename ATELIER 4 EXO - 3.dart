@@ -12,3 +12,8 @@ class Compte {
     }
   }
 }
+void main() {
+  var c = Compte("A123");
+  c.depot(150);
+  print(c.solde);
+}
