@@ -1,30 +1,14 @@
-import 'dart:math';
-abstract class Figure {
-  double aire();
-  double perimetre();
-} 
-class Carre extends Figure {
-  final double cote;
+class Point {
+  double _x, _y;
 
-  Carre(this.cote);
+  Point(this._x, this._y);
 
-  @override
-  double aire() => cote * cote;
+  void move(dx, dy) {
 
-  @override
-  double perimetre() => 4* cote;
-} 
- 
-
-class Cercle extends Figure {
-  final double rayon;
-
-  Cercle(this.rayon);
-
-  @override
-  double aire() => pi * rayon * rayon;
-
-  @override
-  double perimetre() => 2 * pi * rayon;
+    _x += dx;
+    _y += dy;
+  } 
+  void display() {
+    print("$_x, $_y)");
   }
-  
+}
