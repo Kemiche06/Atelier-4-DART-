@@ -21,3 +21,12 @@ class Rectangle extends Forme {
     return longueur * largeur;
   }
 }
+void main() {
+  var c = Cercle(5);
+  c.afficherMessage();
+  print(c.calculerAire());
+
+  var r = Rectangle(4, 3);
+  r.afficherMessage();
+  print(r.calculerAire());
+}
