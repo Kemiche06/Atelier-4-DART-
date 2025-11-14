@@ -4,15 +4,24 @@ class Connectable {
 }
 class ServeurApi extends Connectable {
   @override
-  void connecter(String utilisateur) {}
-
+  void connecter(String utilisateur) {
+  print("serveurAPI : Connexion établie pour $utilisateur.");
+}
   @override
-  void deconnecter() {}
+  void deconnecter() {
+  print("ServeurAPI : Déconnexion réussie.");
+  }
   }
 
-  @override 
-  void connecter(String utilisateur) {}
+class BaseDeDonnees extends Connectable {
+  @override
+  void connecter(String utilisateur) {
+  print("BaseDeDonnées : Connexion établie pour $utilisateur.");
+}
+@override
+void deconnecter() {
+  print("BaseDeDonnees : Déconnexion réussie.");
+}
+  }
 
-  @override 
-  void deconnecter() {}
   
