@@ -24,4 +24,12 @@ void deconnecter() {
 }
   }
 
-  
+  void main() {
+    var api = ServeurApi();
+    var bdd = BaseDeDonnees();
+    List<Connectable> services =[api, bdd];
+    for (var service in services) {
+      service.connecter("Mohand");
+      service.deconnecter();
+    } 
+      }
