@@ -19,3 +19,12 @@ class Paypal extends Paiment {
     print("Paiment de $montant \$ via Paypal ($email).");
   }
 }
+void main() {
+  List<Paiment> paiments = [
+    CarteCredit(150.0, "1234-5678-9999-0000"),
+    Paypal(75.0, "client@example.com"),
+  ];
+  for (var p in paiment) {
+    p.effectuer();
+  }
+}
